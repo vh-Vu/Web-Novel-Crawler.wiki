@@ -2,7 +2,11 @@
 
 # Development process - Git workflow and branching
 
-# Deployment
+# Deployment optimization
+
+## Crawler benchmark
+## Epub gen benchmark
+## Extension release method
 
 # Development environment
 
