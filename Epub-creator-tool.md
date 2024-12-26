@@ -17,3 +17,5 @@
 
 ## Create book testing
 ## Edit book testing
+## Calibre adaption verification
+## Target device verification
